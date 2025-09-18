@@ -1,0 +1,42 @@
+/* Ticker container */
+.ticker-container {
+  display: flex;
+  align-items: center;
+  background: #e60000;
+  color: #fff;
+  padding: 6px 12px;
+  overflow: hidden;
+  white-space: nowrap;
+  border-bottom: 1px solid #ccc;
+}
+
+/* LIVE tag */
+.live-tag {
+  font-weight: bold;
+  margin-right: 10px;
+  border-radius: 4px;
+  padding: 2px 8px;
+  background: #ff0000 !important;
+  color: #fff !important;
+}
+
+/* Ticker scrolling area */
+.ticker {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Content wrapper (doubled for infinite scroll) */
+.ticker-content {
+  display: inline-flex;
+  gap: 50px;
+  white-space: nowrap;
+}
+
+/* Individual headlines */
+.ticker-item {
+  font-size: 14px;
+  color: #fff;
+  font-weight: 500;
+}

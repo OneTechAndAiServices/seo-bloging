@@ -1,0 +1,49 @@
+/* featuredblogs.module.css */
+.fullscreenLoader{
+  position: fixed;
+  inset: 0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: rgba(0,0,0,0.55);
+  z-index: 2000;
+}
+
+.container {
+  padding: 20px;
+}
+
+.heading {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.addBtn {
+  margin-bottom: 20px;
+}
+
+.table {
+  margin-top: 10px;
+}
+
+/* Fix list indentation inside Jodit editor */
+.jodit-wysiwyg ul,
+.jodit-wysiwyg ol {
+  padding-left: 24px;
+  margin-left: 16px;
+}
+
+.jodit-wysiwyg li {
+  margin-bottom: 4px;
+}
+
+/* Fix list indentation inside blog preview */
+.blogContent ul,
+.blogContent ol {
+  padding-left: 24px;
+  margin-left: 16px;
+}
+
+.blogContent li {
+  margin-bottom: 4px;
+}
